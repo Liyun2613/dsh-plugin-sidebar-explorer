@@ -8,6 +8,8 @@ A DSH Web plugin that adds **资源管理器 / Explorer** as a tab in the right 
 - A guide entry on the right sidebar's start page, so the tab can be opened from the column's **+** control.
 - The tab body: breadcrumb navigation, Up/Refresh, filter, sort by name/size/type, hidden-entry toggle, preview toggle, and double-click to open a file in the shipped DSH document preview.
 
+![The Explorer tab in the right sidebar, with a text preview under the list](assets/explorer.png)
+
 ## Use it
 
 1. Expand the right sidebar (the panel toggle at the conversation header's right edge).
