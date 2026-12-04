@@ -38,13 +38,13 @@ dsh_project_check <this directory>
 
 ## Install
 
-Install the packaged release into a DSH profile:
+Install the prebuilt package into a DSH profile:
 
 ```
-dsh plugin add https://github.com/Liyun2613/dsh-plugin-sidebar-explorer/releases/latest/download/dsh-plugin-sidebar-explorer.tgz
+dsh plugin add https://raw.githubusercontent.com/Liyun2613/dsh-plugin-sidebar-explorer/main/dist/dsh-plugin-sidebar-explorer.tgz
 ```
 
-The release asset is packed by the tag workflow (`.github/workflows/release.yml`), so its name carries no version and `releases/latest/download/` keeps working across releases.
+`dist/dsh-plugin-sidebar-explorer.tgz` is the packed bundle (`npm pack`) and is rebuilt on every release. Pushing a `v*` tag also runs `.github/workflows/release.yml`, which packs the same archive into a GitHub Release under the version-free name `dsh-plugin-sidebar-explorer.tgz`.
 
 To develop it, test in a sandbox first instead of touching the profile you work in:
 
