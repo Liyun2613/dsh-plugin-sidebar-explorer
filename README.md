@@ -36,17 +36,20 @@ dsh_project_check <this directory>
 
 ## Install
 
-This is an in-development local bundle. Test it in a sandbox first:
+Install the packaged release into a DSH profile:
+
+```
+dsh plugin add https://github.com/Liyun2613/dsh-plugin-sidebar-explorer/releases/latest/download/dsh-plugin-sidebar-explorer.tgz
+```
+
+The release asset is packed by the tag workflow (`.github/workflows/release.yml`), so its name carries no version and `releases/latest/download/` keeps working across releases.
+
+To develop it, test in a sandbox first instead of touching the profile you work in:
 
 ```
 dsh_sandbox { action: 'create', name: 'dev', plugin: '<this directory>' }
 dsh_sandbox { action: 'start', name: 'dev' }
 ```
-
-Installing into the environment you actually work in is a deliberate step:
-
-- publish it and install by registry spec, or
-- link it locally after setting `DSH_ALLOW_LOCAL_PLUGIN_INSTALL=1` (the install guard in `dsh-plugin-creator` refuses a local bundle install otherwise).
 
 A local directory install links this checkout, but a changed client module needs a client restart to load a fresh module generation.
 

@@ -4,6 +4,24 @@
   "private": true,
   "type": "module",
   "description": "Browse the session workspace from a right-sidebar tab: folder navigation, sorting, filtering, and inline text preview.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "sidebar",
+    "resource-explorer",
+    "file-browser",
+    "workspace"
+  ],
+  "homepage": "https://github.com/Liyun2613/dsh-plugin-sidebar-explorer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Liyun2613/dsh-plugin-sidebar-explorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Liyun2613/dsh-plugin-sidebar-explorer/issues"
+  },
+  "license": "MIT",
   "peerDependencies": {
     "react": "^18.2.0"
   },
@@ -20,7 +38,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "icon.png",
+    "README.md",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {
